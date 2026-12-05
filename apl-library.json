@@ -1,0 +1,20 @@
+{
+  "name": "asv_runner",
+  "package": "asv_runner",
+  "version": "1.0.0",
+  "title": "مكتبة asv_runner — مكتبة asv_runner للغة APL للغة APL",
+  "description": "مكتبة asv_runner للغة APL. كلمات عربية للغة APL تلف حزمة asv_runner.",
+  "entry": "asv_runner_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asv_runner"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asv_runner"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asv_runner"
+}
